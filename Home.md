@@ -1,6 +1,7 @@
 # List of tested games
 
 <details><summary>⚠️ Fallout 4 VR</summary>
+
   * **Engine:** Creation Engine
   * **DLL path:** steam\steamapps\common\Fallout 4 VR
   * **Works?:**  Yes, but TAA most be disabled
@@ -8,6 +9,7 @@
 </details>
 
 <details><summary>⚠️ Skyrim VR</summary>
+
   * **Engine:** Creation Engine
   * **DLL path:** steam\steamapps\common\SkyrimVR
   * **Works?:**  Yes, but TAA most be disabled
