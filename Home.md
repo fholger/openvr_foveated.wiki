@@ -1,11 +1,44 @@
 # List of tested games
 
+<details><summary>✔️ After The Fall</summary>
+
+  * **Engine:** Unity
+  * **DLL path:** steam\steamapps\common\After The Fall\AfterTheFall_Data\Plugins\x86_64
+  * **Works?:**  Yes
+  * **Tested version:** v0.1
+</details>
+
+<details><summary>✔️ Blade & Sorcery</summary>
+
+  * **Engine:** Unity
+  * **DLL path:** steam\steamapps\common\Blade & Sorcery\BladeAndSorcery_Data\Plugins\x86_64
+  * **Works?:**  Yes
+  * **Tested version:** v0.1
+</details>
+
 <details><summary>⚠️ Fallout 4 VR</summary>
 
   * **Engine:** Creation Engine
   * **DLL path:** steam\steamapps\common\Fallout 4 VR
   * **Works?:**  Yes, but TAA most be disabled
   * **Notes:** You need to disable Temporal Anti-Aliasing (TAA) in the VR Performance options, otherwise the image reconstruction does not properly work.
+  * **Tested version:** v0.1
+</details>
+
+<details><summary>✔️ Karnage Chronicles</summary>
+
+  * **Engine:** Unreal
+  * **DLL path:** steam\steamapps\common\Karnage Chronicles\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
+  * **Works?:**  Yes
+  * **Tested version:** pre v0.1
+</details>
+
+<details><summary>✔️ Myst</summary>
+
+  * **Engine:** Unreal
+  * **DLL path:** steam\steamapps\common\Myst\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
+  * **Works?:**  Yes
+  * **Tested version:** pre v0.1
 </details>
 
 <details><summary>⚠️ Skyrim VR</summary>
@@ -14,4 +47,14 @@
   * **DLL path:** steam\steamapps\common\SkyrimVR
   * **Works?:**  Yes, but TAA most be disabled
   * **Notes:** You need to disable Temporal Anti-Aliasing (TAA) in the VR Performance options, otherwise the image reconstruction does not properly work.
+  * **Tested version:** v0.1
+</details>
+
+<details><summary>❌ Surv1v3</summary>
+
+  * **Engine:** Unreal
+  * **DLL path:** steam\steamapps\common\SURV1V3\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
+  * **Works?:**  No
+  * **Notes:** Only the inner ring is rendered properly.
+  * **Tested version:** v0.1
 </details>
