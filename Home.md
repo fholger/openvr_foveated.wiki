@@ -33,11 +33,12 @@
   * **Tested version:** pre v0.1
 </details>
 
-<details><summary>✔️ Myst</summary>
+<details><summary>⚠️ Myst</summary>
 
   * **Engine:** Unreal
   * **DLL path:** steam\steamapps\common\Myst\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
-  * **Works?:**  Yes
+  * **Works?:**  Technically yes, but it doesn't help
+  * **Notes:** Either DLSS needs to be enabled, or anti-aliasing must be set to Low, otherwise image reconstruction does not work properly. Does not appear to have any beneficial impact on rendering performance, though.
   * **Tested version:** pre v0.1
 </details>
 
