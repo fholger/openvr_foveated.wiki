@@ -58,3 +58,11 @@
   * **Notes:** Only the inner ring is rendered properly.
   * **Tested version:** v0.1
 </details>
+
+<details><summary>✔️ The Walking Dead: Saints & Sinners</summary>
+
+  * **Engine:** Unreal
+  * **DLL path:** steam\steamapps\common\TWDSaintsAndSinners\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
+  * **Works?:**  Yes
+  * **Tested version:** v0.1
+</details>
