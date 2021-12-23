@@ -43,6 +43,15 @@
   * **Tested version:** pre v0.1
 </details>
 
+<details><summary>⚠️ Pavlov</summary>
+
+  * **Engine:** Unreal
+  * **DLL path:** steam\steamapps\common\PavlovVR\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_0_16\Win64
+  * **Works?:**  Yes
+  * **Notes:** Start the game with Antialiasing at Medium or higher.
+  * **Tested version:** v0.1
+</details>
+
 <details><summary>⚠️ Skyrim VR</summary>
 
   * **Engine:** Creation Engine
