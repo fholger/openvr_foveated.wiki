@@ -74,6 +74,6 @@
   * **Engine:** Unreal
   * **DLL path:** steam\steamapps\common\TWDSaintsAndSinners\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
   * **Works?:**  Yes
-  * **Notes:** Appears to break if resolution is not set to 100% (both ingame and in SteamVR)
+  * **Notes:** Appears to break if resolution is not set to 100% (both ingame and in SteamVR), performance gains appear to be minor only.
   * **Tested version:** v0.1
 </details>
