@@ -8,11 +8,12 @@
   * **Tested version:** v0.1
 </details>
 
-<details><summary>✔️ Blade & Sorcery</summary>
+<details><summary>⚠️ Blade & Sorcery</summary>
 
   * **Engine:** Unity
   * **DLL path:** steam\steamapps\common\Blade & Sorcery\BladeAndSorcery_Data\Plugins\x86_64
   * **Works?:**  Yes
+  * **Notes:** Has a detrimental effect on performance, so not recommended right now.
   * **Tested version:** v0.1
 </details>
 
