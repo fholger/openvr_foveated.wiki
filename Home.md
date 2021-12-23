@@ -59,6 +59,15 @@
   * **Tested version:** v0.1
 </details>
 
+<details><summary>❌ The Talos Principle</summary>
+
+  * **Engine:** Custom
+  * **DLL path:** steam\steamapps\common\The Talos Principle VR\Bin\x64
+  * **Works?:**  No
+  * **Notes:** Image reconstruction doesn't work properly, artifacts present on all but the inner ring.
+  * **Tested version:** v0.1
+</details>
+
 <details><summary>✔️ The Walking Dead: Saints & Sinners</summary>
 
   * **Engine:** Unreal
