@@ -69,10 +69,11 @@
   * **Tested version:** v0.1
 </details>
 
-<details><summary>✔️ The Walking Dead: Saints & Sinners</summary>
+<details><summary>⚠️ The Walking Dead: Saints & Sinners</summary>
 
   * **Engine:** Unreal
   * **DLL path:** steam\steamapps\common\TWDSaintsAndSinners\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
   * **Works?:**  Yes
+  * **Notes:** Appears to break if resolution is not set to 100% (both ingame and in SteamVR)
   * **Tested version:** v0.1
 </details>
