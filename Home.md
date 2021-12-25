@@ -17,6 +17,15 @@
   * **Tested version:** v0.1
 </details>
 
+<details><summary>⚠️ Contractors</summary>
+
+  * **Engine:** Unreal Engine 4
+  * **DLL path:** steam\steamapps\common\ContractorsVR\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
+  * **Works?:**  Kinda
+  * **Notes:** Playable but sniper scopes and spectator screen looks like LED screen with small dots.
+  * **Tested version:** v0.1
+</details>
+
 <details><summary>⚠️ Fallout 4 VR</summary>
 
   * **Engine:** Creation Engine
