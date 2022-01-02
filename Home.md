@@ -26,6 +26,15 @@
   * **Tested version:** v0.1
 </details>
 
+<details><summary>⚠️ DCS</summary>
+
+  * **Engine:** EDGE
+  * **DLL path:** DCS World\bin
+  * **Works?:**  Yes/No
+  * **Notes:** without useVariableRateShading option it doesnt work and you can see the rings clearly. When the option is on the rings are gone but there is no performance gain.
+  * **Tested version:** v0.2
+</details>
+
 <details><summary>⚠️ Fallout 4 VR</summary>
 
   * **Engine:** Creation Engine
