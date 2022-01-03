@@ -35,12 +35,30 @@
   * **Tested version:** v0.2
 </details>
 
+<details><summary>❌ Elite Dangerous</summary>
+
+  * **Engine:** Cobra
+  * **DLL path:** Steam\steamapps\common\Elite Dangerous\Products\elite-dangerous-odyssey-64\Openvr\win64
+  * **Works?:**  No
+  * **Notes:** Does not seem to be working currently.
+  * **Tested version:** v12.15.279380
+</details>
+
+<details><summary>❌ EVERSPACE</summary>
+
+  * **Engine:** Unreal Engine 4
+  * **DLL path:** Steam\steamapps\common\EVERSPACE\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_0_11\Win64
+  * **Works?:**  No
+  * **Notes:** Crashes the game on startup.
+  * **Tested version:** v1.3.5
+</details>
+
 <details><summary>⚠️ Fallout 4 VR</summary>
 
   * **Engine:** Creation Engine
   * **DLL path:** steam\steamapps\common\Fallout 4 VR
-  * **Works?:**  Yes, but TAA most be disabled
-  * **Notes:** You need to disable Temporal Anti-Aliasing (TAA) in the VR Performance options, otherwise the image reconstruction does not properly work.
+  * **Works?:**  Yes, but TAA must be disabled
+  * **Notes:** You need to disable Temporal Anti-Aliasing (TAA) in the VR Performance options, otherwise the image reconstruction does not work properly.
   * **Tested version:** v0.1
 </details>
 
