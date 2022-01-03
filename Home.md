@@ -26,6 +26,15 @@
   * **Tested version:** v0.1
 </details>
 
+<details><summary>❌ Cooking Simulator VR</summary>
+
+  * **Engine:** Unity
+  * **DLL path:** Steam\steamapps\common\Cooking Simulator VR\CookingSimulatorVR_Data\Plugins\x86_64
+  * **Works?:**  No
+  * **Notes:** Game fails to start.
+  * **Tested version:** v1.0.8
+</details>
+
 <details><summary>⚠️ DCS</summary>
 
   * **Engine:** EDGE
