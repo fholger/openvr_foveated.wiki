@@ -17,6 +17,16 @@
   * **Tested version:** v0.1
 </details>
 
+<details><summary>✔️ Blade Runner 9732</summary>
+
+  * **Engine:** Unity
+  * **DLL path:** \steam\steamapps\common\BR9732_Data\Plugins
+  * **Works?:**  Yes, with just a small glitch (see notes below).
+  * **§ Comparison:** https://imgsli.com/ODkyOTI
+  * **Notes:** Worked on a GeForce GTX 1660, with both Variable Rate Shading (VRS) and Radial Density Masking (RDM). The only glitch I found was Z-fighting on the street (_don't confuse it with Street Fighting on Z!_), seen from the balcony.
+  * **Tested version:** v0.1
+</details>
+
 <details><summary>⚠️ Contractors</summary>
 
   * **Engine:** Unreal Engine 4
