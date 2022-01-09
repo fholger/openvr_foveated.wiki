@@ -107,6 +107,15 @@
   * **Tested version:** v0.1
 </details>
 
+<details><summary>⚠️ Risk of Rain 2 VR Mod</summary>
+
+  * **Engine:** Unity
+  * **DLL path:** steam\steamapps\common\Risk of Rain 2\Risk of Rain 2_Data\Plugins
+  * **Works?:** Only on UI
+  * **Notes:** Detrimental impact to framerate, only impacts UI and does not scale rendered geometry or shaders as viewed by the RoR2 desktop window.
+  * **Tested version:** v0.2
+</details>
+
 <details><summary>⚠️ Skyrim VR</summary>
 
   * **Engine:** Creation Engine
