@@ -8,6 +8,15 @@
   * **Tested version:** v0.1
 </details>
 
+<details><summary>❌ Assetto Corsa Competizione</summary>
+
+  * **Engine:** UE4
+  * **DLL path:** steamapps\common\Assetto Corsa Competizione\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64
+  * **Works?:**  No
+  * **Notes:** Game fails to start, Valve Index + RTX3080, tested with nVidia VRS on and off
+  * **Tested version:** v0.2
+</details>
+
 <details><summary>⚠️ Blade & Sorcery</summary>
 
   * **Engine:** Unity
