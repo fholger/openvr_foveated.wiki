@@ -90,6 +90,17 @@
   * **Tested version:** v0.1
 </details>
 
+</details>
+
+<details><summary>⚠️ Hotdogs, Horseshoes and Hand grenades </summary>
+
+  * **Engine:** Unity
+  * **DLL path:** steamapps\common\H3VR\h3vr_Data\Plugins
+  * **Works?:**  Yes
+  * **Notes:** High CPU frame time, Valve Index + RTX3070 + 5600x, tested with nVidia VRS on and off
+  * **Tested version:** v0.2
+</details>
+
 <details><summary>✔️ Karnage Chronicles</summary>
 
   * **Engine:** Unreal
