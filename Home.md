@@ -40,7 +40,7 @@
 
   * **Engine:** Unity
   * **DLL path:** \Steam\steamapps\common\Budget Cuts\Budget Cuts_Data\Plugins
-  * **Works?:**  Yes, with just a small glitch (see notes below).
+  * **Works?:**  Yes.
   * **Notes:** Worked on a GeForce GTX 1660, tested only with Variable Rate Shading (VRS).
   * **Tested version:** v0.2
 </details>
