@@ -132,7 +132,7 @@
   * **Engine:** Unreal
   * **DLL path:** steam\steamapps\common\PavlovVR\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_0_16\Win64
   * **Works?:**  Yes
-  * **Notes:** Start the game with Antialiasing at Medium or higher.
+  * **Notes:** Start the game with Antialiasing at Medium or higher, Render Resolution has to be anywhere below 100%.
   * **Tested version:** v0.1
 </details>
 
